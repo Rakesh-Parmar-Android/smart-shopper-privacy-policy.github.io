@@ -1,0 +1,1 @@
+# smart-shopper-privacy-policy.github.io
